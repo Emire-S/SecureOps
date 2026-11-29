@@ -1,0 +1,12 @@
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /projeler/SecureOps/
+
+    # Gerçek dosya ve klasörleri atla
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # CodeIgniter 3 yönlendirmesi
+    RewriteRule ^(.*)$ index.php?/$1 [L,QSA]
+</IfModule>

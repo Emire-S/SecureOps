@@ -1,0 +1,78 @@
+
+# =====================================
+# SECUREOPS - GITIGNORE
+# CodeIgniter 3 / XAMPP
+# =====================================
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment / Secrets
+.env
+.env.*
+!.env.example
+
+# Database credentials
+/application/config/database.php
+
+# Database backups
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+
+# CodeIgniter Cache
+/application/cache/*
+!/application/cache/index.html
+
+# CodeIgniter Logs
+/application/logs/*
+!/application/logs/index.html
+
+# Keep .htaccess files
+!application/*/.htaccess
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.old
+
+# Composer
+/vendor/
+
+# User Guide Build Files
+/user_guide_src/build/*
+/user_guide_src/cilexer/build/*
+/user_guide_src/cilexer/dist/*
+/user_guide_src/cilexer/pycilexer.egg-info/*
+
+# Tests
+/tests/mocks/database/ci_test.sqlite
+/tests/tests/
+/tests/results/
+
+# IDE Files
+/nbproject/
+/.idea/
+/.vscode/
+
+# Sublime Text
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+
+# Windows / XAMPP temporary files
+*.pid
+*.seed
+# CodeIgniter sensitive configuration
+/application/config/config.php
+
+# Local PHP test file
+/test.php
